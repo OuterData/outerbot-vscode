@@ -71,7 +71,11 @@ Pro also includes:
 
 ## Privacy
 
-Your code and conversations are processed by your chosen AI provider (Anthropic or OpenAI) using your own API key. Session context is stored locally in your project at `.outerbot/`. OuterBot does not store your code on its servers.
+**Community (BYOK):** Your conversations are sent directly to your chosen AI provider (Anthropic or OpenAI) using your own API key. OuterBot proxies the request but does not store your code or conversations.
+
+**Pro (Managed AI):** Conversations are processed through OuterBot's servers using a managed API key. Your Guardian briefing — a structured summary of project context, decisions, and file activity — is synced to the cloud so it's accessible on mobile. Your actual source code is never uploaded.
+
+Session context and chat history are stored locally in your project at `.outerbot/`.
 
 ## Support
 
